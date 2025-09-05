@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>コンセプト - Bistro Lumière（ビストロ・リュミエール）</title>
+  <meta name="description" content="Bistro Lumièreのコンセプトをご紹介。シェフの想い、こだわりの食材と調理法、温かみのある店内の雰囲気をお伝えします。">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header__container container">
+      <div class="header__logo">
+        <a href="index.html" class="header__logo-link">
+          <h1 class="header__logo-text">Bistro Lumière</h1>
+        </a>
+      </div>
+      
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link">トップ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="about.html" class="header__nav-link header__nav-link--current">コンセプト</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="menu.html" class="header__nav-link">メニュー</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="news.html" class="header__nav-link">お知らせ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ハンバーガーメニューボタン（モバイル用） -->
+      <button class="header__hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- モバイルナビゲーション -->
+    <nav class="header__nav header__nav--mobile">
+      <ul class="header__nav-list">
+        <li class="header__nav-item">
+          <a href="index.html" class="header__nav-link">トップ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="about.html" class="header__nav-link header__nav-link--current">コンセプト</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="menu.html" class="header__nav-link">メニュー</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="news.html" class="header__nav-link">お知らせ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ページヘッダー -->
+  <section class="page-header">
+    <div class="page-header__container">
+      <!-- パンくずナビゲーション -->
+      <nav class="breadcrumb" aria-label="パンくずナビゲーション">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">ホーム</a>
+          </li>
+          <li class="breadcrumb__item">
+            <span class="breadcrumb__current">コンセプト</span>
+          </li>
+        </ol>
+      </nav>
+      
+      <!-- ページタイトル -->
+      <h1 class="page-title">About Bistro Lumière</h1>
+      <p class="page-subtitle">フランスの伝統と日本の心遣いが織りなす、特別な空間</p>
+    </div>
+  </section>
+
+  <!-- メインコンテンツ -->
+  <main class="page-main">
+    <div class="page-content">
+      <!-- シェフ紹介セクション -->
+      <section class="content-section chef-section">
+        <div class="content-card">
+          <h2 class="content-heading">シェフからのメッセージ</h2>
+          <div class="chef-intro">
+            <div class="chef-intro__image">
+              <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="シェフの写真" loading="lazy">
+            </div>
+            <div class="chef-intro__content">
+              <p class="content-text">
+                フランスで修業を積んだ経験と、日本人ならではの繊細な感性を大切に、
+                お客様に心から喜んでいただける料理をお作りしています。
+              </p>
+              <p class="content-text">
+                食材選びから盛り付けまで、すべての工程に想いを込めて。
+                季節の移ろいを感じられる、記憶に残るひとときをお届けいたします。
+              </p>
+              <div class="chef-intro__signature">
+                <p class="chef-intro__name">料理長　田中 光一</p>
+                <p class="chef-intro__career">フランス・リヨン「Le Bernardin」にて5年間修業</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- こだわりセクション -->
+      <section class="content-section commitment-section">
+        <h2 class="content-heading">私たちの3つのこだわり</h2>
+        
+        <div class="commitment-grid">
+          <div class="commitment-item">
+            <div class="commitment-item__image">
+              <img src="https://images.unsplash.com/photo-1516594798947-e65505dbb29d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="新鮮な食材" loading="lazy">
+            </div>
+            <div class="commitment-item__content">
+              <h3 class="content-subheading">厳選した食材</h3>
+              <p class="content-text">
+                毎朝市場に足を運び、その日一番の食材を厳選。
+                生産者の顔が見える、安心で美味しい食材のみを使用しています。
+              </p>
+            </div>
+          </div>
+
+          <div class="commitment-item">
+            <div class="commitment-item__image">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="伝統的な調理法" loading="lazy">
+            </div>
+            <div class="commitment-item__content">
+              <h3 class="content-subheading">伝統的な調理法</h3>
+              <p class="content-text">
+                フランス料理の伝統的な技法を基本としながら、
+                現代の感性を取り入れた、独自のスタイルを追求しています。
+              </p>
+            </div>
+          </div>
+
+          <div class="commitment-item">
+            <div class="commitment-item__image">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="心のこもったサービス" loading="lazy">
+            </div>
+            <div class="commitment-item__content">
+              <h3 class="content-subheading">心のこもったサービス</h3>
+              <p class="content-text">
+                お客様一人ひとりに寄り添い、特別な時間を演出。
+                記念日やお祝いの席を、より思い出深いものにいたします。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 店内ギャラリーセクション -->
+      <section class="content-section gallery-section">
+        <h2 class="content-heading">店内の雰囲気</h2>
+        <p class="content-text content-text--center content-text--large">
+          温かな照明に包まれた落ち着いた空間で、ゆったりとしたお食事をお楽しみください
+        </p>
+        
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="メインダイニング" loading="lazy">
+            <div class="gallery-item__caption">メインダイニング</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="カウンター席" loading="lazy">
+            <div class="gallery-item__caption">カウンター席</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="個室" loading="lazy">
+            <div class="gallery-item__caption">個室（2〜4名様）</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="テラス席" loading="lazy">
+            <div class="gallery-item__caption">テラス席（季節限定）</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTAセクション -->
+      <section class="content-section cta-section">
+        <div class="content-card">
+          <div class="cta-content">
+            <h2 class="content-heading">ご予約・お問い合わせ</h2>
+            <p class="content-text content-text--center">
+              特別なお食事の時間を、私たちにお任せください。<br>
+              お電話またはオンラインでのご予約を承っております。
+            </p>
+            <div class="cta-buttons">
+              <a href="reservation.html" class="page-button page-button--large">
+                <span>オンライン予約</span>
+                <span class="page-button__icon">→</span>
+              </a>
+              <a href="tel:03-1234-5678" class="page-button page-button--secondary page-button--large">
+                <span>お電話で予約</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__content">
+        <!-- 店舗情報 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">店舗情報</h3>
+          <div class="footer__info">
+            <p class="footer__info-item">
+              <span class="footer__info-label">店名:</span>
+              <span class="footer__info-value">Bistro Lumière</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">住所:</span>
+              <span class="footer__info-value">〒150-0001 東京都渋谷区神宮前3-15-7</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">電話:</span>
+              <a href="tel:03-1234-5678" class="footer__info-value footer__link">03-1234-5678</a>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">メール:</span>
+              <a href="mailto:info@bistro-lumiere.jp" class="footer__info-value footer__link">info@bistro-lumiere.jp</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- 営業時間 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">営業時間</h3>
+          <div class="footer__hours">
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ランチ:</span>
+              <span class="footer__hours-value">11:30 - 15:00 (L.O. 14:30)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ディナー:</span>
+              <span class="footer__hours-value">17:30 - 23:00 (L.O. 22:00)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">定休日:</span>
+              <span class="footer__hours-value">毎週月曜日</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNSリンク -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">SNS</h3>
+          <div class="footer__sns">
+            <a href="https://www.instagram.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <span class="footer__sns-icon">📷</span>
+              <span class="footer__sns-text">Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <span class="footer__sns-icon">📘</span>
+              <span class="footer__sns-text">Facebook</span>
+            </a>
+            <a href="https://twitter.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <span class="footer__sns-icon">🐦</span>
+              <span class="footer__sns-text">Twitter</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- コピーライト -->
+      <div class="footer__copyright">
+        <p>&copy; 2024 Bistro Lumière. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

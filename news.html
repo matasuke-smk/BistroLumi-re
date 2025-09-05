@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お知らせ - Bistro Lumière（ビストロ・リュミエール）</title>
+  <meta name="description" content="Bistro Lumièreからのお知らせ。新メニューやイベント情報、営業時間の変更など、最新情報をお届けします。">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header__container container">
+      <div class="header__logo">
+        <a href="index.html" class="header__logo-link">
+          <h1 class="header__logo-text">Bistro Lumière</h1>
+        </a>
+      </div>
+      
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link">トップ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="about.html" class="header__nav-link">コンセプト</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="menu.html" class="header__nav-link">メニュー</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="news.html" class="header__nav-link header__nav-link--current">お知らせ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ハンバーガーメニューボタン（モバイル用） -->
+      <button class="header__hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- モバイルナビゲーション -->
+    <nav class="header__nav header__nav--mobile">
+      <ul class="header__nav-list">
+        <li class="header__nav-item">
+          <a href="index.html" class="header__nav-link">トップ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="about.html" class="header__nav-link">コンセプト</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="menu.html" class="header__nav-link">メニュー</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="news.html" class="header__nav-link header__nav-link--current">お知らせ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ページヘッダー -->
+  <section class="page-header">
+    <div class="page-header__container">
+      <!-- パンくずナビゲーション -->
+      <nav class="breadcrumb" aria-label="パンくずナビゲーション">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">ホーム</a>
+          </li>
+          <li class="breadcrumb__item">
+            <span class="breadcrumb__current">お知らせ</span>
+          </li>
+        </ol>
+      </nav>
+      
+      <!-- ページタイトル -->
+      <h1 class="page-title">News</h1>
+      <p class="page-subtitle">最新のお知らせとイベント情報をお届けします</p>
+    </div>
+  </section>
+
+  <!-- メインコンテンツ -->
+  <main class="page-main">
+    <div class="page-content">
+      <!-- お知らせ一覧セクション -->
+      <section class="content-section news-section">
+        <h2 class="content-heading">最新のお知らせ</h2>
+        <p class="content-text content-text--center">
+          Bistro Lumièreからの大切なお知らせやイベント情報をご案内いたします
+        </p>
+        
+        <div class="news-list">
+          <!-- お知らせ1: 重要なお知らせ -->
+          <article class="news-item news-item--important">
+            <div class="news-header">
+              <time class="news-date" datetime="2024-03-15">2024.03.15</time>
+              <span class="news-category news-category--important">重要</span>
+            </div>
+            <h3 class="news-title">春季休業のお知らせ</h3>
+            <div class="news-content">
+              <p>
+                いつもBistro Lumièreをご利用いただき、誠にありがとうございます。
+              </p>
+              <p>
+                誠に勝手ながら、設備メンテナンスのため下記の期間を休業とさせていただきます。
+              </p>
+              <p>
+                <strong>休業期間: 2024年4月1日（月）〜 4月3日（水）</strong>
+              </p>
+              <p>
+                4月4日（木）より通常営業を再開いたします。ご迷惑をおかけいたしますが、何卒ご理解のほどよろしくお願い申し上げます。
+              </p>
+              <p>
+                なお、休業期間中のお問い合わせにつきましては、メール（info@bistro-lumiere.jp）にて承っております。順次ご返信いたしますので、お気軽にお問い合わせください。
+              </p>
+            </div>
+          </article>
+
+          <!-- お知らせ2: イベント情報 -->
+          <article class="news-item news-item--event">
+            <div class="news-header">
+              <time class="news-date" datetime="2024-03-10">2024.03.10</time>
+              <span class="news-category news-category--event">イベント</span>
+            </div>
+            <h3 class="news-title">春の特別コース「Printemps（プランタン）」登場</h3>
+            <div class="news-content">
+              <p>
+                春の訪れを感じる季節限定コース「Printemps（プランタン）」をご用意いたしました。
+              </p>
+              <p>
+                <strong>期間: 3月20日（水・祝）〜 5月31日（金）</strong><br>
+                <strong>料金: ¥9,800（税込）</strong>
+              </p>
+              <p>
+                旬の春野菜と桜鱒を使用したアミューズブーシュから始まり、ホタルイカと菜の花のリゾット、仔羊のローストと春キャベツのブレゼなど、春らしい食材をふんだんに使用した全6品のコースです。
+              </p>
+              <p>
+                デザートには桜のムースとイチゴのコンポートを組み合わせた、見た目にも美しい一品をご用意しております。
+              </p>
+              <p>
+                <strong>ご予約はお電話または当ホームページの予約フォームより承っております。</strong>この機会にぜひ、春の恵みをお楽しみください。
+              </p>
+            </div>
+          </article>
+
+          <!-- お知らせ3: 一般的なお知らせ -->
+          <article class="news-item">
+            <div class="news-header">
+              <time class="news-date" datetime="2024-03-05">2024.03.05</time>
+              <span class="news-category news-category--general">一般</span>
+            </div>
+            <h3 class="news-title">テラス席のご利用再開について</h3>
+            <div class="news-content">
+              <p>
+                暖かな春の陽気に恵まれる季節となりました。皆様にはいかがお過ごしでしょうか。
+              </p>
+              <p>
+                この度、冬季の間お休みをいただいておりました<strong>テラス席の営業を3月15日（金）より再開</strong>いたします。
+              </p>
+              <p>
+                テラス席では、表参道の街並みを眺めながら、爽やかな空気の中でお食事をお楽しみいただけます。8席ご用意しており、2〜4名様でのご利用に最適です。
+              </p>
+              <p>
+                テラス席をご希望の方は、ご予約の際に「テラス席希望」とお伝えください。なお、雨天や強風の場合は、安全のため店内でのお食事に変更させていただく場合がございます。
+              </p>
+              <p>
+                春の心地よい陽射しの中で、特別なひとときをお過ごしください。スタッフ一同、皆様のお越しを心よりお待ちしております。
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 過去のお知らせについて -->
+      <section class="content-section archive-info-section">
+        <div class="content-card">
+          <h2 class="content-heading">過去のお知らせについて</h2>
+          <p class="content-text content-text--center">
+            過去のお知らせや詳細な情報につきましては、<br>
+            お電話またはメールにてお気軽にお問い合わせください。
+          </p>
+          
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="contact-icon">📞</div>
+              <div class="contact-info">
+                <h3 class="contact-title">お電話でのお問い合わせ</h3>
+                <p class="contact-detail">
+                  <a href="tel:03-1234-5678" class="contact-link">03-1234-5678</a><br>
+                  受付時間: 10:00〜21:00（月曜日を除く）
+                </p>
+              </div>
+            </div>
+            
+            <div class="contact-method">
+              <div class="contact-icon">✉️</div>
+              <div class="contact-info">
+                <h3 class="contact-title">メールでのお問い合わせ</h3>
+                <p class="contact-detail">
+                  <a href="mailto:info@bistro-lumiere.jp" class="contact-link">info@bistro-lumiere.jp</a><br>
+                  24時間受付・順次ご返信いたします
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTAセクション -->
+      <section class="content-section cta-section">
+        <div class="content-card">
+          <div class="cta-content">
+            <h2 class="content-heading">ご予約はこちら</h2>
+            <p class="content-text content-text--center">
+              季節の特別コースや通常メニューのご予約を承っております。<br>
+              特別な日のお食事に、ぜひBistro Lumièreをご利用ください。
+            </p>
+            <div class="cta-buttons">
+              <a href="reservation.html" class="page-button page-button--large">
+                <span>オンライン予約</span>
+                <span class="page-button__icon">→</span>
+              </a>
+              <a href="tel:03-1234-5678" class="page-button page-button--secondary page-button--large">
+                <span>お電話で予約</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__content">
+        <!-- 店舗情報 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">店舗情報</h3>
+          <div class="footer__info">
+            <p class="footer__info-item">
+              <span class="footer__info-label">店名:</span>
+              <span class="footer__info-value">Bistro Lumière</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">住所:</span>
+              <span class="footer__info-value">〒150-0001 東京都渋谷区神宮前3-15-7</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">電話:</span>
+              <a href="tel:03-1234-5678" class="footer__info-value footer__link">03-1234-5678</a>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">メール:</span>
+              <a href="mailto:info@bistro-lumiere.jp" class="footer__info-value footer__link">info@bistro-lumiere.jp</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- 営業時間 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">営業時間</h3>
+          <div class="footer__hours">
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ランチ:</span>
+              <span class="footer__hours-value">11:30 - 15:00 (L.O. 14:30)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ディナー:</span>
+              <span class="footer__hours-value">17:30 - 23:00 (L.O. 22:00)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">定休日:</span>
+              <span class="footer__hours-value">毎週月曜日</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNSリンク -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">SNS</h3>
+          <div class="footer__sns">
+            <a href="https://www.instagram.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <span class="footer__sns-icon">📷</span>
+              <span class="footer__sns-text">Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <span class="footer__sns-icon">📘</span>
+              <span class="footer__sns-text">Facebook</span>
+            </a>
+            <a href="https://twitter.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <span class="footer__sns-icon">🐦</span>
+              <span class="footer__sns-text">Twitter</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- コピーライト -->
+      <div class="footer__copyright">
+        <p>&copy; 2024 Bistro Lumière. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

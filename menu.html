@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メニュー - Bistro Lumière（ビストロ・リュミエール）</title>
+  <meta name="description" content="Bistro Lumièreのメニューをご紹介。厳選した食材を使用したランチ・ディナーコースをご用意しております。">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header__container container">
+      <div class="header__logo">
+        <a href="index.html" class="header__logo-link">
+          <h1 class="header__logo-text">Bistro Lumière</h1>
+        </a>
+      </div>
+      
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link">トップ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="about.html" class="header__nav-link">コンセプト</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="menu.html" class="header__nav-link header__nav-link--current">メニュー</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="news.html" class="header__nav-link">お知らせ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ハンバーガーメニューボタン（モバイル用） -->
+      <button class="header__hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- モバイルナビゲーション -->
+    <nav class="header__nav header__nav--mobile">
+      <ul class="header__nav-list">
+        <li class="header__nav-item">
+          <a href="index.html" class="header__nav-link">トップ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="about.html" class="header__nav-link">コンセプト</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="menu.html" class="header__nav-link header__nav-link--current">メニュー</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="news.html" class="header__nav-link">お知らせ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ページヘッダー -->
+  <section class="page-header">
+    <div class="page-header__container">
+      <!-- パンくずナビゲーション -->
+      <nav class="breadcrumb" aria-label="パンくずナビゲーション">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">ホーム</a>
+          </li>
+          <li class="breadcrumb__item">
+            <span class="breadcrumb__current">メニュー</span>
+          </li>
+        </ol>
+      </nav>
+      
+      <!-- ページタイトル -->
+      <h1 class="page-title">Menu</h1>
+      <p class="page-subtitle">季節の恵みを活かしたフランス料理の数々をお楽しみください</p>
+    </div>
+  </section>
+
+  <!-- メインコンテンツ -->
+  <main class="page-main">
+    <div class="page-content">
+      <!-- メニュー紹介文 -->
+      <section class="content-section menu-intro">
+        <div class="content-card">
+          <p class="content-text content-text--center">
+            シェフが厳選した旬の食材を使用し、フランス料理の伝統と現代の技法を組み合わせた特別なコースをご用意しております。<br>
+            季節ごとに変わるメニューで、いつお越しいただいても新しい発見をお約束いたします。
+          </p>
+        </div>
+      </section>
+
+      <!-- メインメニューセクション -->
+      <section class="content-section menu-section">
+        <!-- ランチメニューアコーディオン -->
+        <div class="menu-accordion">
+          <div class="menu-accordion__item">
+            <button class="menu-accordion__header" aria-expanded="false" data-target="lunch-menu">
+              <h2 class="menu-accordion__title">Lunch Menu</h2>
+              <span class="menu-accordion__subtitle">11:30 - 15:00 (L.O. 14:30)</span>
+              <span class="menu-accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="menu-accordion__content" id="lunch-menu">
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">本日の鮮魚のカルパッチョ</h4>
+                  <p class="menu-item__description">シトラスオイルとハーブのマリネ</p>
+                  <span class="menu-item__price">¥1,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="本日の鮮魚のカルパッチョ" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">フォアグラのテリーヌ</h4>
+                  <p class="menu-item__description">ブリオッシュと季節のコンポート添え</p>
+                  <span class="menu-item__price">¥2,400</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="フォアグラのテリーヌ" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">野菜のテリーヌ</h4>
+                  <p class="menu-item__description">彩り豊かな季節野菜のグラティネ</p>
+                  <span class="menu-item__price">¥1,600</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="野菜のテリーヌ" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">本日の魚料理</h4>
+                  <p class="menu-item__description">白身魚のポワレ レモンバターソース</p>
+                  <span class="menu-item__price">¥2,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1485963631004-f2f00b1d6606?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="本日の魚料理" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">鴨胸肉のロースト</h4>
+                  <p class="menu-item__description">オレンジとグランマルニエのソース</p>
+                  <span class="menu-item__price">¥3,200</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="鴨胸肉のロースト" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">牛頬肉の赤ワイン煮込み</h4>
+                  <p class="menu-item__description">マッシュポテトとグレーズド野菜添え</p>
+                  <span class="menu-item__price">¥3,600</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="牛頬肉の赤ワイン煮込み" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1519915028121-7d3463d20b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">季節のタルト</h4>
+                  <p class="menu-item__description">バニラアイスクリーム添え</p>
+                  <span class="menu-item__price">¥1,200</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="季節のタルト" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">チョコレートムース</h4>
+                  <p class="menu-item__description">ベリーコンポートとミントのアクセント</p>
+                  <span class="menu-item__price">¥1,400</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="チョコレートムース" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">チーズプレート</h4>
+                  <p class="menu-item__description">フランス産チーズ3種とナッツ、ハチミツ</p>
+                  <span class="menu-item__price">¥1,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="チーズプレート" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ディナーメニューアコーディオン -->
+        <div class="menu-accordion">
+          <div class="menu-accordion__item">
+            <button class="menu-accordion__header" aria-expanded="false" data-target="dinner-menu">
+              <h2 class="menu-accordion__title">Dinner Menu</h2>
+              <span class="menu-accordion__subtitle">17:30 - 23:00 (L.O. 22:00)</span>
+              <span class="menu-accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="menu-accordion__content" id="dinner-menu">
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">キャビアとオイスター</h4>
+                  <p class="menu-item__description">シャンパンジュレ添え</p>
+                  <span class="menu-item__price">¥4,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="キャビアとオイスター" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">ウニとトリュフのフラン</h4>
+                  <p class="menu-item__description">クリーミーな玉子豆腐仕立て</p>
+                  <span class="menu-item__price">¥3,600</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="ウニとトリュフのフラン" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">鴨のロースト サラダ仕立て</h4>
+                  <p class="menu-item__description">温かいサラダと胡桃のドレッシング</p>
+                  <span class="menu-item__price">¥2,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="鴨のロースト サラダ仕立て" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">オマール海老のグリエ</h4>
+                  <p class="menu-item__description">アメリケーヌソースとサフランリゾット</p>
+                  <span class="menu-item__price">¥5,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="オマール海老のグリエ" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">和牛フィレ肉のロースト</h4>
+                  <p class="menu-item__description">ボルドレーズソースと季節野菜</p>
+                  <span class="menu-item__price">¥6,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="和牛フィレ肉のロースト" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1448043552756-e747b7a2b2b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">鹿肉のロティ</h4>
+                  <p class="menu-item__description">ジュニパーベリーソースとキノコのリゾット</p>
+                  <span class="menu-item__price">¥4,200</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1448043552756-e747b7a2b2b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="鹿肉のロティ" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">ヴァローナチョコレートのスフレ</h4>
+                  <p class="menu-item__description">バニラビーンズアイスクリーム添え</p>
+                  <span class="menu-item__price">¥1,800</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="ヴァローナチョコレートのスフレ" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1519915028121-7d3463d20b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">洋梨のタルト タタン</h4>
+                  <p class="menu-item__description">シナモンアイスクリームとキャラメルソース</p>
+                  <span class="menu-item__price">¥1,600</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="洋梨のタルト タタン" loading="lazy">
+                </div>
+              </div>
+              <div class="menu-item menu-item--detailed" data-menu-details='{"image":"https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"}'>
+                <div class="menu-item__info">
+                  <h4 class="menu-item__name">フロマージュブランのムース</h4>
+                  <p class="menu-item__description">季節のフルーツとピスタチオのクランブル</p>
+                  <span class="menu-item__price">¥1,400</span>
+                </div>
+                <div class="menu-item__thumbnail">
+                  <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="フロマージュブランのムース" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- コースメニューセクション -->
+      <section class="content-section course-section">
+        <div class="content-card">
+          <h2 class="content-heading">Course Menu</h2>
+          <p class="content-text content-text--center">
+            シェフが厳選したお料理を組み合わせた特別なコースメニューもご用意しております
+          </p>
+          
+          <div class="course-grid">
+            <div class="course-item">
+              <h3 class="course-item__title">ランチコース</h3>
+              <p class="course-item__description">前菜・メイン・デザート・コーヒー</p>
+              <span class="course-item__price">¥4,500</span>
+            </div>
+            <div class="course-item">
+              <h3 class="course-item__title">ディナーコース</h3>
+              <p class="course-item__description">アミューズ・前菜・魚料理・肉料理・デザート・コーヒー</p>
+              <span class="course-item__price">¥8,800</span>
+            </div>
+            <div class="course-item">
+              <h3 class="course-item__title">シェフおまかせコース</h3>
+              <p class="course-item__description">その日の最高の食材でお作りする特別コース</p>
+              <span class="course-item__price">¥12,000</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTAセクション -->
+      <section class="content-section cta-section">
+        <div class="content-card">
+          <div class="cta-content">
+            <h2 class="content-heading">ご予約はこちら</h2>
+            <p class="content-text content-text--center">
+              特別なお食事の時間を、私たちにお任せください。<br>
+              お電話またはオンラインでのご予約を承っております。
+            </p>
+            <div class="cta-buttons">
+              <a href="reservation.html" class="page-button page-button--large">
+                <span>オンライン予約</span>
+                <span class="page-button__icon">→</span>
+              </a>
+              <a href="tel:03-1234-5678" class="page-button page-button--secondary page-button--large">
+                <span>お電話で予約</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__content">
+        <!-- 店舗情報 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">店舗情報</h3>
+          <div class="footer__info">
+            <p class="footer__info-item">
+              <span class="footer__info-label">店名:</span>
+              <span class="footer__info-value">Bistro Lumière</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">住所:</span>
+              <span class="footer__info-value">〒150-0001 東京都渋谷区神宮前3-15-7</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">電話:</span>
+              <a href="tel:03-1234-5678" class="footer__info-value footer__link">03-1234-5678</a>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">メール:</span>
+              <a href="mailto:info@bistro-lumiere.jp" class="footer__info-value footer__link">info@bistro-lumiere.jp</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- 営業時間 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">営業時間</h3>
+          <div class="footer__hours">
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ランチ:</span>
+              <span class="footer__hours-value">11:30 - 15:00 (L.O. 14:30)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ディナー:</span>
+              <span class="footer__hours-value">17:30 - 23:00 (L.O. 22:00)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">定休日:</span>
+              <span class="footer__hours-value">毎週月曜日</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNSリンク -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">SNS</h3>
+          <div class="footer__sns">
+            <a href="https://www.instagram.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <span class="footer__sns-icon">📷</span>
+              <span class="footer__sns-text">Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <span class="footer__sns-icon">📘</span>
+              <span class="footer__sns-text">Facebook</span>
+            </a>
+            <a href="https://twitter.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <span class="footer__sns-icon">🐦</span>
+              <span class="footer__sns-text">Twitter</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- コピーライト -->
+      <div class="footer__copyright">
+        <p>&copy; 2024 Bistro Lumière. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- メニュー詳細モーダル -->
+  <div id="menu-modal" class="menu-modal" style="display: none;">
+    <div class="menu-modal__overlay"></div>
+    <div class="menu-modal__content">
+      <button class="menu-modal__close" aria-label="閉じる">×</button>
+      <div class="menu-modal__image">
+        <img id="modal-image" src="" alt="" loading="lazy">
+      </div>
+      <div class="menu-modal__info">
+        <h3 id="modal-title" class="menu-modal__title"></h3>
+        <span id="modal-price" class="menu-modal__price"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

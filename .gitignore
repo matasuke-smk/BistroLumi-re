@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if needed later)
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Cache directories
+.cache/
+
+# Environment variables
+.env
+.env.local
+.env.production

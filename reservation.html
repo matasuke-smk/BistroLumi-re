@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご予約 - Bistro Lumière（ビストロ・リュミエール）</title>
+  <meta name="description" content="Bistro Lumièreのご予約フォーム。お電話またはオンラインでのご予約を承っております。">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header__container container">
+      <div class="header__logo">
+        <a href="index.html" class="header__logo-link">
+          <h1 class="header__logo-text">Bistro Lumière</h1>
+        </a>
+      </div>
+      
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link">トップ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="about.html" class="header__nav-link">コンセプト</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="menu.html" class="header__nav-link">メニュー</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="news.html" class="header__nav-link">お知らせ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="reservation.html" class="header__nav-link header__nav-link--current header__nav-link--reservation">ご予約</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ハンバーガーメニューボタン（モバイル用） -->
+      <button class="header__hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- モバイルナビゲーション -->
+    <nav class="header__nav header__nav--mobile">
+      <ul class="header__nav-list">
+        <li class="header__nav-item">
+          <a href="index.html" class="header__nav-link">トップ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="about.html" class="header__nav-link">コンセプト</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="menu.html" class="header__nav-link">メニュー</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="access.html" class="header__nav-link">店舗情報・アクセス</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="news.html" class="header__nav-link">お知らせ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="reservation.html" class="header__nav-link header__nav-link--current header__nav-link--reservation">ご予約</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ページヘッダー -->
+  <section class="page-header">
+    <div class="page-header__container">
+      <!-- パンくずナビゲーション -->
+      <nav class="breadcrumb" aria-label="パンくずナビゲーション">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">ホーム</a>
+          </li>
+          <li class="breadcrumb__item">
+            <span class="breadcrumb__current">ご予約</span>
+          </li>
+        </ol>
+      </nav>
+      
+      <!-- ページタイトル -->
+      <h1 class="page-title">Reservation</h1>
+      <p class="page-subtitle">特別なお食事のひとときをお約束いたします</p>
+    </div>
+  </section>
+
+  <!-- メインコンテンツ -->
+  <main class="page-main">
+    <div class="page-content">
+      <!-- 予約方法案内 -->
+      <section class="content-section reservation-info">
+        <div class="content-card">
+          <h2 class="content-heading">ご予約について</h2>
+          <div class="reservation-methods">
+            <div class="reservation-method">
+              <h3 class="reservation-method__title">📞 お電話でのご予約</h3>
+              <p class="reservation-method__text">
+                お急ぎの方は、お電話でのご予約をおすすめいたします。<br>
+                <strong class="reservation-method__phone">
+                  <a href="tel:03-1234-5678">03-1234-5678</a>
+                </strong>
+              </p>
+              <p class="reservation-method__hours">
+                受付時間：10:00 - 21:00（月曜日を除く）
+              </p>
+            </div>
+            <div class="reservation-method">
+              <h3 class="reservation-method__title">💻 オンライン予約</h3>
+              <p class="reservation-method__text">
+                24時間いつでもご予約可能です。<br>
+                下記フォームに必要事項をご入力ください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 予約フォームセクション -->
+      <section class="content-section reservation-form-section">
+        <div class="content-card">
+          <h2 class="content-heading">オンライン予約フォーム</h2>
+          
+          <!-- フォーム完了メッセージ（初期は非表示） -->
+          <div id="reservation-success" class="reservation-success" style="display: none;">
+            <div class="success-icon">✓</div>
+            <h3 class="success-title">ご予約を承りました</h3>
+            <p class="success-message">
+              ご予約内容を確認いたします。<br>
+              24時間以内にお電話またはメールにてご連絡いたします。<br>
+              ありがとうございました。
+            </p>
+            <button type="button" class="page-button" onclick="resetReservationForm()">
+              新しい予約をする
+            </button>
+          </div>
+
+          <!-- 確認画面（初期は非表示） -->
+          <div id="reservation-confirm" class="reservation-confirm" style="display: none;">
+            <h3 class="confirm-title">ご予約内容の確認</h3>
+            <p class="confirm-subtitle">以下の内容でご予約をお受けいたします。よろしければ「予約を確定する」ボタンを押してください。</p>
+            
+            <div class="confirm-content">
+              <div class="confirm-item">
+                <span class="confirm-label">お名前</span>
+                <span class="confirm-value" id="confirm-name"></span>
+              </div>
+              <div class="confirm-item">
+                <span class="confirm-label">フリガナ</span>
+                <span class="confirm-value" id="confirm-kana"></span>
+              </div>
+              <div class="confirm-item">
+                <span class="confirm-label">電話番号</span>
+                <span class="confirm-value" id="confirm-phone"></span>
+              </div>
+              <div class="confirm-item">
+                <span class="confirm-label">メールアドレス</span>
+                <span class="confirm-value" id="confirm-email"></span>
+              </div>
+              <div class="confirm-item">
+                <span class="confirm-label">ご希望日</span>
+                <span class="confirm-value" id="confirm-date"></span>
+              </div>
+              <div class="confirm-item">
+                <span class="confirm-label">ご希望時間</span>
+                <span class="confirm-value" id="confirm-time"></span>
+              </div>
+              <div class="confirm-item">
+                <span class="confirm-label">人数</span>
+                <span class="confirm-value" id="confirm-guests"></span>
+              </div>
+              <div class="confirm-item confirm-item--full" id="confirm-requests-item" style="display: none;">
+                <span class="confirm-label">ご要望・備考</span>
+                <span class="confirm-value" id="confirm-requests"></span>
+              </div>
+            </div>
+
+            <div class="confirm-actions">
+              <button type="button" class="page-button page-button--secondary" onclick="showReservationForm()">
+                内容を修正する
+              </button>
+              <button type="button" class="page-button" onclick="submitReservation()">
+                予約を確定する
+              </button>
+            </div>
+          </div>
+
+          <!-- 予約フォーム -->
+          <form id="reservation-form" class="reservation-form" novalidate>
+            <div class="form-row">
+              <div class="form-group form-group--required">
+                <label for="name" class="form-label">お名前</label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name" 
+                  class="form-input" 
+                  required
+                  aria-describedby="name-error"
+                  autocomplete="name"
+                >
+                <div id="name-error" class="form-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group form-group--required">
+                <label for="kana" class="form-label">フリガナ</label>
+                <input 
+                  type="text" 
+                  id="kana" 
+                  name="kana" 
+                  class="form-input" 
+                  required
+                  aria-describedby="kana-error"
+                  autocomplete="name"
+                  placeholder="タナカ タロウ"
+                >
+                <div id="kana-error" class="form-error" role="alert" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group form-group--required">
+                <label for="phone" class="form-label">電話番号</label>
+                <input 
+                  type="tel" 
+                  id="phone" 
+                  name="phone" 
+                  class="form-input" 
+                  required
+                  aria-describedby="phone-error"
+                  autocomplete="tel"
+                  placeholder="03-1234-5678"
+                >
+                <div id="phone-error" class="form-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group form-group--required">
+                <label for="email" class="form-label">メールアドレス</label>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email" 
+                  class="form-input" 
+                  required
+                  aria-describedby="email-error"
+                  autocomplete="email"
+                  placeholder="example@email.com"
+                >
+                <div id="email-error" class="form-error" role="alert" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group form-group--required">
+                <label for="date" class="form-label">ご希望日</label>
+                <input 
+                  type="date" 
+                  id="date" 
+                  name="date" 
+                  class="form-input" 
+                  required
+                  aria-describedby="date-error"
+                  min=""
+                >
+                <div id="date-error" class="form-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group form-group--required">
+                <label for="time" class="form-label">ご希望時間</label>
+                <select 
+                  id="time" 
+                  name="time" 
+                  class="form-select" 
+                  required
+                  aria-describedby="time-error"
+                >
+                  <option value="">お選びください</option>
+                  <optgroup label="ランチ">
+                    <option value="11:30">11:30</option>
+                    <option value="12:00">12:00</option>
+                    <option value="12:30">12:30</option>
+                    <option value="13:00">13:00</option>
+                    <option value="13:30">13:30</option>
+                    <option value="14:00">14:00</option>
+                    <option value="14:30">14:30（ラストオーダー）</option>
+                  </optgroup>
+                  <optgroup label="ディナー">
+                    <option value="17:30">17:30</option>
+                    <option value="18:00">18:00</option>
+                    <option value="18:30">18:30</option>
+                    <option value="19:00">19:00</option>
+                    <option value="19:30">19:30</option>
+                    <option value="20:00">20:00</option>
+                    <option value="20:30">20:30</option>
+                    <option value="21:00">21:00</option>
+                    <option value="21:30">21:30</option>
+                    <option value="22:00">22:00（ラストオーダー）</option>
+                  </optgroup>
+                </select>
+                <div id="time-error" class="form-error" role="alert" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group form-group--required">
+                <label for="guests" class="form-label">人数</label>
+                <select 
+                  id="guests" 
+                  name="guests" 
+                  class="form-select" 
+                  required
+                  aria-describedby="guests-error"
+                >
+                  <option value="">お選びください</option>
+                  <option value="1">1名</option>
+                  <option value="2">2名</option>
+                  <option value="3">3名</option>
+                  <option value="4">4名</option>
+                  <option value="5">5名</option>
+                  <option value="6">6名</option>
+                  <option value="7">7名</option>
+                  <option value="8">8名</option>
+                  <option value="9">9名以上（要相談）</option>
+                </select>
+                <div id="guests-error" class="form-error" role="alert" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="requests" class="form-label">ご要望・備考</label>
+              <textarea 
+                id="requests" 
+                name="requests" 
+                class="form-textarea" 
+                rows="4"
+                aria-describedby="requests-help"
+                placeholder="アレルギーや特別なご要望がございましたら、お気軽にお書きください。"
+              ></textarea>
+              <div id="requests-help" class="form-help">
+                アレルギー情報、お祝いのご利用、その他ご要望がございましたらご記入ください。
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="page-button page-button--large form-submit">
+                予約内容を確認する
+              </button>
+            </div>
+
+            <div class="form-note">
+              <p class="form-note__text">
+                ※ご予約の確定は、お店からの確認連絡をもって完了となります。<br>
+                ※当日・翌日のご予約はお電話にてお願いいたします。<br>
+                ※大人数でのご利用や特別なご要望がある場合は、事前にお電話でご相談ください。
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__content">
+        <!-- 店舗情報 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">店舗情報</h3>
+          <div class="footer__info">
+            <p class="footer__info-item">
+              <span class="footer__info-label">店名:</span>
+              <span class="footer__info-value">Bistro Lumière</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">住所:</span>
+              <span class="footer__info-value">〒150-0001 東京都渋谷区神宮前3-15-7</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">電話:</span>
+              <a href="tel:03-1234-5678" class="footer__info-value footer__link">03-1234-5678</a>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">メール:</span>
+              <a href="mailto:info@bistro-lumiere.jp" class="footer__info-value footer__link">info@bistro-lumiere.jp</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- 営業時間 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">営業時間</h3>
+          <div class="footer__hours">
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ランチ:</span>
+              <span class="footer__hours-value">11:30 - 15:00 (L.O. 14:30)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ディナー:</span>
+              <span class="footer__hours-value">17:30 - 23:00 (L.O. 22:00)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">定休日:</span>
+              <span class="footer__hours-value">毎週月曜日</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNSリンク -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">SNS</h3>
+          <div class="footer__sns">
+            <a href="https://www.instagram.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <span class="footer__sns-icon">📷</span>
+              <span class="footer__sns-text">Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <span class="footer__sns-icon">📘</span>
+              <span class="footer__sns-text">Facebook</span>
+            </a>
+            <a href="https://twitter.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <span class="footer__sns-icon">🐦</span>
+              <span class="footer__sns-text">Twitter</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- コピーライト -->
+      <div class="footer__copyright">
+        <p>&copy; 2024 Bistro Lumière. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

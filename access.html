@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>店舗情報・アクセス - Bistro Lumière（ビストロ・リュミエール）</title>
+  <meta name="description" content="Bistro Lumièreの店舗情報、アクセス方法、営業時間をご案内いたします。表参道駅から徒歩3分の好立地です。">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header__container container">
+      <div class="header__logo">
+        <a href="index.html" class="header__logo-link">
+          <h1 class="header__logo-text">Bistro Lumière</h1>
+        </a>
+      </div>
+      
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link">トップ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="about.html" class="header__nav-link">コンセプト</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="menu.html" class="header__nav-link">メニュー</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="access.html" class="header__nav-link header__nav-link--current">店舗情報・アクセス</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="news.html" class="header__nav-link">お知らせ</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ハンバーガーメニューボタン（モバイル用） -->
+      <button class="header__hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- モバイルナビゲーション -->
+    <nav class="header__nav header__nav--mobile">
+      <ul class="header__nav-list">
+        <li class="header__nav-item">
+          <a href="index.html" class="header__nav-link">トップ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="about.html" class="header__nav-link">コンセプト</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="menu.html" class="header__nav-link">メニュー</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="access.html" class="header__nav-link header__nav-link--current">店舗情報・アクセス</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="news.html" class="header__nav-link">お知らせ</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="reservation.html" class="header__nav-link header__nav-link--reservation">ご予約</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ページヘッダー -->
+  <section class="page-header">
+    <div class="page-header__container">
+      <!-- パンくずナビゲーション -->
+      <nav class="breadcrumb" aria-label="パンくずナビゲーション">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">ホーム</a>
+          </li>
+          <li class="breadcrumb__item">
+            <span class="breadcrumb__current">店舗情報・アクセス</span>
+          </li>
+        </ol>
+      </nav>
+      
+      <!-- ページタイトル -->
+      <h1 class="page-title">Access & Information</h1>
+      <p class="page-subtitle">表参道の閑静な路地に佇む、隠れ家的なビストロ</p>
+    </div>
+  </section>
+
+  <!-- メインコンテンツ -->
+  <main class="page-main">
+    <div class="page-content">
+      <!-- 店舗情報セクション -->
+      <section class="content-section store-info-section">
+        <h2 class="content-heading">店舗情報</h2>
+        
+        <div class="store-info-grid">
+          <!-- 基本情報 -->
+          <div class="store-info-card">
+            <div class="store-info-table-wrapper">
+              <table class="store-info-table">
+                <tbody>
+                  <tr class="store-info-row">
+                    <th class="store-info-header">店舗名</th>
+                    <td class="store-info-data">Bistro Lumière<br><span class="store-info-sub">ビストロ・リュミエール</span></td>
+                  </tr>
+                  <tr class="store-info-row">
+                    <th class="store-info-header">住所</th>
+                    <td class="store-info-data">
+                      〒150-0001<br>
+                      東京都渋谷区神宮前3-15-7<br>
+                      エスポワール表参道 1F
+                    </td>
+                  </tr>
+                  <tr class="store-info-row">
+                    <th class="store-info-header">電話番号</th>
+                    <td class="store-info-data">
+                      <a href="tel:03-1234-5678" class="store-info-phone">03-1234-5678</a>
+                    </td>
+                  </tr>
+                  <tr class="store-info-row">
+                    <th class="store-info-header">メール</th>
+                    <td class="store-info-data">
+                      <a href="mailto:info@bistro-lumiere.jp" class="store-info-email">info@bistro-lumiere.jp</a>
+                    </td>
+                  </tr>
+                  <tr class="store-info-row">
+                    <th class="store-info-header">最寄り駅</th>
+                    <td class="store-info-data">
+                      東京メトロ 表参道駅 B2出口より徒歩3分<br>
+                      JR山手線 原宿駅 表参道口より徒歩8分
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 営業時間・定休日 -->
+          <div class="store-info-card">
+            <h3 class="store-info-card-title">営業時間・定休日</h3>
+            <div class="hours-grid">
+              <div class="hours-item">
+                <div class="hours-label">ランチ</div>
+                <div class="hours-time">11:30 - 15:00</div>
+                <div class="hours-note">ラストオーダー 14:30</div>
+              </div>
+              <div class="hours-item">
+                <div class="hours-label">ディナー</div>
+                <div class="hours-time">17:30 - 23:00</div>
+                <div class="hours-note">ラストオーダー 22:00</div>
+              </div>
+              <div class="hours-item hours-item--closed">
+                <div class="hours-label">定休日</div>
+                <div class="hours-time">毎週月曜日</div>
+                <div class="hours-note">祝日の場合は翌日休業</div>
+              </div>
+            </div>
+            
+            <div class="store-notice">
+              <p class="store-notice-text">
+                ※年末年始・お盆期間は営業時間が変更になる場合がございます。<br>
+                ※貸切営業の場合は、通常営業をお休みする場合がございます。<br>
+                お越しの際は事前にお電話でご確認ください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 地図セクション -->
+      <section class="content-section map-section">
+        <h2 class="content-heading">アクセスマップ</h2>
+        
+        <div class="map-container">
+          <div class="map-embed">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.0882742472757!2d139.70771831525896!3d35.67066398019779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ca2b8c99bb3%3A0x6c6d6db4bf5f0394!2z6KGo5Y-C6YGT6aeF!5e0!3m2!1sja!2sjp!4v1234567890123"
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Bistro Lumière 所在地"
+              aria-label="Google Maps - Bistro Lumière の場所を表示"
+            ></iframe>
+          </div>
+          
+          <div class="map-info">
+            <h3 class="map-info-title">道順のご案内</h3>
+            <div class="direction-steps">
+              <div class="direction-step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                  <h4 class="step-title">表参道駅 B2出口</h4>
+                  <p class="step-description">東京メトロ表参道駅のB2出口を出て、表参道方面に向かいます。</p>
+                </div>
+              </div>
+              
+              <div class="direction-step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                  <h4 class="step-title">神宮前交差点方面</h4>
+                  <p class="step-description">表参道を直進し、神宮前交差点を過ぎて約50m進みます。</p>
+                </div>
+              </div>
+              
+              <div class="direction-step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                  <h4 class="step-title">左の路地に入る</h4>
+                  <p class="step-description">左手に見えるカフェの角を左に曲がり、閑静な路地に入ります。</p>
+                </div>
+              </div>
+              
+              <div class="direction-step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                  <h4 class="step-title">到着</h4>
+                  <p class="step-description">約30m進むと右手に「Bistro Lumière」の看板が見えます。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 駐車場・その他情報 -->
+      <section class="content-section additional-info-section">
+        <div class="info-grid">
+          <div class="info-card">
+            <h3 class="info-card-title">🚗 駐車場のご案内</h3>
+            <div class="info-card-content">
+              <p class="info-text">
+                専用駐車場はございませんので、お車でお越しの際は近隣のコインパーキングをご利用ください。
+              </p>
+              <div class="parking-list">
+                <div class="parking-item">
+                  <h4 class="parking-name">表参道パーキング</h4>
+                  <p class="parking-detail">徒歩1分 / 24時間営業 / 1時間400円</p>
+                </div>
+                <div class="parking-item">
+                  <h4 class="parking-name">神宮前第一駐車場</h4>
+                  <p class="parking-detail">徒歩2分 / 24時間営業 / 1時間350円</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h3 class="info-card-title">🚃 公共交通機関</h3>
+            <div class="info-card-content">
+              <div class="transport-list">
+                <div class="transport-item">
+                  <div class="transport-line">東京メトロ 銀座線・半蔵門線・千代田線</div>
+                  <div class="transport-station">表参道駅 B2出口</div>
+                  <div class="transport-time">徒歩3分</div>
+                </div>
+                <div class="transport-item">
+                  <div class="transport-line">JR山手線</div>
+                  <div class="transport-station">原宿駅 表参道口</div>
+                  <div class="transport-time">徒歩8分</div>
+                </div>
+                <div class="transport-item">
+                  <div class="transport-line">東京メトロ 副都心線</div>
+                  <div class="transport-station">明治神宮前〈原宿〉駅 5番出口</div>
+                  <div class="transport-time">徒歩6分</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h3 class="info-card-title">ℹ️ その他のご案内</h3>
+            <div class="info-card-content">
+              <ul class="other-info-list">
+                <li class="other-info-item">
+                  <strong>座席数:</strong> 32席（テーブル席24席、カウンター席8席）
+                </li>
+                <li class="other-info-item">
+                  <strong>個室:</strong> 2〜4名様用個室 2室（要予約）
+                </li>
+                <li class="other-info-item">
+                  <strong>テラス席:</strong> 春〜秋限定で8席ご用意
+                </li>
+                <li class="other-info-item">
+                  <strong>禁煙・喫煙:</strong> 店内完全禁煙
+                </li>
+                <li class="other-info-item">
+                  <strong>貸切:</strong> 20名様〜承ります（要相談）
+                </li>
+                <li class="other-info-item">
+                  <strong>お子様:</strong> お子様連れ歓迎（キッズメニューあり）
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTAセクション -->
+      <section class="content-section cta-section">
+        <div class="content-card">
+          <div class="cta-content">
+            <h2 class="content-heading">ご予約・お問い合わせ</h2>
+            <p class="content-text content-text--center">
+              ご不明な点やご質問がございましたら、<br>
+              お気軽にお電話またはメールでお問い合わせください。
+            </p>
+            <div class="cta-buttons">
+              <a href="reservation.html" class="page-button page-button--large">
+                <span>オンライン予約</span>
+                <span class="page-button__icon">→</span>
+              </a>
+              <a href="tel:03-1234-5678" class="page-button page-button--secondary page-button--large">
+                <span>お電話で予約</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__content">
+        <!-- 店舗情報 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">店舗情報</h3>
+          <div class="footer__info">
+            <p class="footer__info-item">
+              <span class="footer__info-label">店名:</span>
+              <span class="footer__info-value">Bistro Lumière</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">住所:</span>
+              <span class="footer__info-value">〒150-0001 東京都渋谷区神宮前3-15-7</span>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">電話:</span>
+              <a href="tel:03-1234-5678" class="footer__info-value footer__link">03-1234-5678</a>
+            </p>
+            <p class="footer__info-item">
+              <span class="footer__info-label">メール:</span>
+              <a href="mailto:info@bistro-lumiere.jp" class="footer__info-value footer__link">info@bistro-lumiere.jp</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- 営業時間 -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">営業時間</h3>
+          <div class="footer__hours">
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ランチ:</span>
+              <span class="footer__hours-value">11:30 - 15:00 (L.O. 14:30)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">ディナー:</span>
+              <span class="footer__hours-value">17:30 - 23:00 (L.O. 22:00)</span>
+            </div>
+            <div class="footer__hours-item">
+              <span class="footer__hours-label">定休日:</span>
+              <span class="footer__hours-value">毎週月曜日</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNSリンク -->
+        <div class="footer__section">
+          <h3 class="footer__section-title">SNS</h3>
+          <div class="footer__sns">
+            <a href="https://www.instagram.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <span class="footer__sns-icon">📷</span>
+              <span class="footer__sns-text">Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <span class="footer__sns-icon">📘</span>
+              <span class="footer__sns-text">Facebook</span>
+            </a>
+            <a href="https://twitter.com/bistrolumiere" class="footer__sns-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <span class="footer__sns-icon">🐦</span>
+              <span class="footer__sns-text">Twitter</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- コピーライト -->
+      <div class="footer__copyright">
+        <p>&copy; 2024 Bistro Lumière. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
